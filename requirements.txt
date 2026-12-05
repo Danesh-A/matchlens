@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+streamlit
+python-dotenv
+pydantic
+pandas
+scikit-learn
+pytest
